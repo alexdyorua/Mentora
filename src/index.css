@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+.neon-glow {
+  box-shadow: 0 0 20px rgba(153, 69, 255, 0.3);
+}
+
+.neon-border {
+  border: 1px solid rgba(153, 69, 255, 0.5);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #9945FF 0%, #14F195 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, rgba(153, 69, 255, 0.1) 0%, rgba(20, 241, 149, 0.1) 100%);
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 30px rgba(153, 69, 255, 0.5);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
